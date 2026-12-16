@@ -117,8 +117,6 @@ This project is open source and available for research, educational, and advocac
 
 For questions, corrections, or collaboration opportunities, please:
 - Open an issue on this repository
-- Visit [Relevant Research](https://relevant-research.com/)
-
 ---
 
 *This directory is maintained as a public service to increase transparency and accessibility of information about the U.S. immigration detention system.*
