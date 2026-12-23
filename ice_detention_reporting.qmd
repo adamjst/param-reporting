@@ -557,7 +557,7 @@ facility_map
 
 ## Interval Average Daily Population (Interval ADP)
 
-This is a backward moving average calculation of facility populations based on ICE data. For more information, see the background paper [here](https://relevant-research.com/work).
+This is a backward moving average calculation of facility populations based on ICE data. For more information, see the background paper [here](https://detentionreports.com/white-paper.html).
 
 ![](`r image`)
 
